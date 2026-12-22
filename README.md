@@ -10,3 +10,5 @@ Téléchargez la dernière version dans [Releases](https://github.com/dhadjhenni
 - Linux : `.AppImage` ou `.deb`
 
 Une fois installé, Cartograph se met à jour tout seul. Ce dépôt ne contient que les releases ; elles sont publiées automatiquement.
+
+Le code source est sur [dhadjhenni/cartograph](https://github.com/dhadjhenni/cartograph). Cartograph est distribué sous [licence MIT](LICENSE).
